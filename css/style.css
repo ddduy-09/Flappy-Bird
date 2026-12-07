@@ -1,0 +1,16 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #222;
+  overflow: hidden;
+}
+#game-canvas {
+  max-height: 100vh;
+  max-width: 100vw;
+  border: 2px solid #000;
+  touch-action: none;       /* tránh cuộn/zoom khi chạm trên điện thoại */
+  user-select: none;
+}
